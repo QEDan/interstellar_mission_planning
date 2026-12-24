@@ -51,6 +51,10 @@ For engineering design, replace the screening response with validated
 species/energy-resolved particle transport and a selected radiation protection
 quantity/standard.
 
+The next-step plan for replacing illustrative dose responses with publicly
+sourced spectra and a bounded transport calculation is in
+[`docs/radiation_shielding_mass_estimation_plan.md`](docs/radiation_shielding_mass_estimation_plan.md).
+
 ## Development Setup
 
 This project uses [`uv`](https://docs.astral.sh/uv/) for Python environment and package management.
