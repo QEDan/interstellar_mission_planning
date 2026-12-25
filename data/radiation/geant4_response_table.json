@@ -1,0 +1,456 @@
+{
+  "tables": [
+    {
+      "name": "G4_POLYETHYLENE (nominal)",
+      "added_material_density_kg_per_m3": 940.0,
+      "interpolation": "log_linear",
+      "metadata": {
+        "source_tool": "Geant4 (geant4-pybind==0.1.4)",
+        "tool_version": "$Name: geant4-11-05 [MT]$",
+        "physics_list": "QGSP_BIC_HP",
+        "production_cuts": "2 mm default",
+        "geometry": "normal incidence slab + 2 cm G4_WATER phantom",
+        "random_seed": 42,
+        "species": [
+          "H",
+          "He",
+          "C",
+          "O",
+          "Fe"
+        ],
+        "spectrum_id": "crdb_spectra.json",
+        "spectrum_sha256": "83009c613031053abfcba3538ed43b4a40193acf497b45687996daca210f490e",
+        "material_stack": "G4_POLYETHYLENE",
+        "scoring_quantity": "energy_deposition_with_ICRP60_Q_LET",
+        "dose_quantity_label": "dose equivalent (Sv, ICRP 60 Q(L) proxy)",
+        "is_proxy": true,
+        "conversion_reference": "Step-level ICRP 60 Q(L_inf) using G4EmCalculator electronic dE/dx in water (not organ-weighted ICRP 103 effective dose).",
+        "illustrative_only": false,
+        "spectrum_envelope": "nominal",
+        "scenario_label": "G4_POLYETHYLENE",
+        "notes": "7 log-spaced bins in [0.05, 100] GeV/n; 300 primaries per (species, E, x). Log-log interpolation bridges Voyager 1 / AMS-02 gap."
+      },
+      "points": [
+        {
+          "areal_density_g_per_cm2": 0.0,
+          "dose_rate_sv_per_year": 1.2951683540916084,
+          "absorbed_dose_rate_gy_per_year": 0.4268360433320856,
+          "primary_dose_rate_sv_per_year": 1.159981311588449,
+          "neutron_dose_rate_sv_per_year": 0.007977611708619494,
+          "fragment_dose_rate_sv_per_year": 0.12274346817287461,
+          "photon_dose_rate_sv_per_year": 0.004465962621664911,
+          "statistical_uncertainty_sv_per_year": 0.0188040873103939
+        },
+        {
+          "areal_density_g_per_cm2": 1.0,
+          "dose_rate_sv_per_year": 1.1709664522054797,
+          "absorbed_dose_rate_gy_per_year": 0.4647571344540155,
+          "primary_dose_rate_sv_per_year": 0.9373458091249834,
+          "neutron_dose_rate_sv_per_year": 0.019310388222818872,
+          "fragment_dose_rate_sv_per_year": 0.20855738903256668,
+          "photon_dose_rate_sv_per_year": 0.005752865825110503,
+          "statistical_uncertainty_sv_per_year": 0.026737477798823774
+        },
+        {
+          "areal_density_g_per_cm2": 3.0,
+          "dose_rate_sv_per_year": 0.8439635832701674,
+          "absorbed_dose_rate_gy_per_year": 0.5247265280836388,
+          "primary_dose_rate_sv_per_year": 0.555643793438396,
+          "neutron_dose_rate_sv_per_year": 0.03301158905734636,
+          "fragment_dose_rate_sv_per_year": 0.24911302285156214,
+          "photon_dose_rate_sv_per_year": 0.006195177922862336,
+          "statistical_uncertainty_sv_per_year": 0.03913770902101897
+        },
+        {
+          "areal_density_g_per_cm2": 10.0,
+          "dose_rate_sv_per_year": 0.45957277552925757,
+          "absorbed_dose_rate_gy_per_year": 0.2612514368189806,
+          "primary_dose_rate_sv_per_year": 0.21169737168840003,
+          "neutron_dose_rate_sv_per_year": 0.03890726912442206,
+          "fragment_dose_rate_sv_per_year": 0.20103050978831666,
+          "photon_dose_rate_sv_per_year": 0.007937624928119051,
+          "statistical_uncertainty_sv_per_year": 0.021127586537138896
+        },
+        {
+          "areal_density_g_per_cm2": 30.0,
+          "dose_rate_sv_per_year": 0.47750778071815025,
+          "absorbed_dose_rate_gy_per_year": 0.33333512348382016,
+          "primary_dose_rate_sv_per_year": 0.1900078153689847,
+          "neutron_dose_rate_sv_per_year": 0.07757173026202437,
+          "fragment_dose_rate_sv_per_year": 0.1923007259124528,
+          "photon_dose_rate_sv_per_year": 0.01762750917468841,
+          "statistical_uncertainty_sv_per_year": 0.025557727409277142
+        },
+        {
+          "areal_density_g_per_cm2": 100.0,
+          "dose_rate_sv_per_year": 0.2729003881612258,
+          "absorbed_dose_rate_gy_per_year": 0.15630129672893187,
+          "primary_dose_rate_sv_per_year": 0.014062665424796393,
+          "neutron_dose_rate_sv_per_year": 0.08610891282188532,
+          "fragment_dose_rate_sv_per_year": 0.13545871892826536,
+          "photon_dose_rate_sv_per_year": 0.037270090986280736,
+          "statistical_uncertainty_sv_per_year": 0.02244213404501474
+        },
+        {
+          "areal_density_g_per_cm2": 300.0,
+          "dose_rate_sv_per_year": 0.10477026068393509,
+          "absorbed_dose_rate_gy_per_year": 0.06918991391775678,
+          "primary_dose_rate_sv_per_year": 0.0002073293568413228,
+          "neutron_dose_rate_sv_per_year": 0.03827056301589646,
+          "fragment_dose_rate_sv_per_year": 0.03341293264121366,
+          "photon_dose_rate_sv_per_year": 0.03287943566998567,
+          "statistical_uncertainty_sv_per_year": 0.006338637457315891
+        },
+        {
+          "areal_density_g_per_cm2": 600.0,
+          "dose_rate_sv_per_year": 0.022481520543886958,
+          "absorbed_dose_rate_gy_per_year": 0.01245595775666764,
+          "primary_dose_rate_sv_per_year": 2.816121350683227e-06,
+          "neutron_dose_rate_sv_per_year": 0.011709831412338983,
+          "fragment_dose_rate_sv_per_year": 0.004766138677331343,
+          "photon_dose_rate_sv_per_year": 0.006002734332865919,
+          "statistical_uncertainty_sv_per_year": 0.0037952907697535883
+        }
+      ]
+    },
+    {
+      "name": "G4_POLYETHYLENE (conservative)",
+      "added_material_density_kg_per_m3": 940.0,
+      "interpolation": "log_linear",
+      "metadata": {
+        "source_tool": "Geant4 (geant4-pybind==0.1.4)",
+        "tool_version": "$Name: geant4-11-05 [MT]$",
+        "physics_list": "QGSP_BIC_HP",
+        "production_cuts": "2 mm default",
+        "geometry": "normal incidence slab + 2 cm G4_WATER phantom",
+        "random_seed": 42,
+        "species": [
+          "H",
+          "He",
+          "C",
+          "O",
+          "Fe"
+        ],
+        "spectrum_id": "crdb_spectra.json",
+        "spectrum_sha256": "83009c613031053abfcba3538ed43b4a40193acf497b45687996daca210f490e",
+        "material_stack": "G4_POLYETHYLENE",
+        "scoring_quantity": "energy_deposition_with_ICRP60_Q_LET",
+        "dose_quantity_label": "dose equivalent (Sv, ICRP 60 Q(L) proxy)",
+        "is_proxy": true,
+        "conversion_reference": "Step-level ICRP 60 Q(L_inf) using G4EmCalculator electronic dE/dx in water (not organ-weighted ICRP 103 effective dose).",
+        "illustrative_only": false,
+        "spectrum_envelope": "conservative",
+        "scenario_label": "G4_POLYETHYLENE",
+        "notes": "7 log-spaced bins in [0.05, 100] GeV/n; 300 primaries per (species, E, x). Log-log interpolation bridges Voyager 1 / AMS-02 gap."
+      },
+      "points": [
+        {
+          "areal_density_g_per_cm2": 0.0,
+          "dose_rate_sv_per_year": 1.4028757005235806,
+          "absorbed_dose_rate_gy_per_year": 0.4566669372407772,
+          "primary_dose_rate_sv_per_year": 1.2586519466571147,
+          "neutron_dose_rate_sv_per_year": 0.008457096218166585,
+          "fragment_dose_rate_sv_per_year": 0.13108132928018654,
+          "photon_dose_rate_sv_per_year": 0.004685328368112438,
+          "statistical_uncertainty_sv_per_year": 0.019985277556561366
+        },
+        {
+          "areal_density_g_per_cm2": 1.0,
+          "dose_rate_sv_per_year": 1.2675074495613052,
+          "absorbed_dose_rate_gy_per_year": 0.4968421587712104,
+          "primary_dose_rate_sv_per_year": 1.0169433085196296,
+          "neutron_dose_rate_sv_per_year": 0.020444397794294702,
+          "fragment_dose_rate_sv_per_year": 0.22409847396454505,
+          "photon_dose_rate_sv_per_year": 0.006021269282836095,
+          "statistical_uncertainty_sv_per_year": 0.028528551149880895
+        },
+        {
+          "areal_density_g_per_cm2": 3.0,
+          "dose_rate_sv_per_year": 0.9042785398473009,
+          "absorbed_dose_rate_gy_per_year": 0.5602982146206804,
+          "primary_dose_rate_sv_per_year": 0.596530663646283,
+          "neutron_dose_rate_sv_per_year": 0.0350381022691246,
+          "fragment_dose_rate_sv_per_year": 0.2662307851037033,
+          "photon_dose_rate_sv_per_year": 0.0064789888281897075,
+          "statistical_uncertainty_sv_per_year": 0.04172201382728028
+        },
+        {
+          "areal_density_g_per_cm2": 10.0,
+          "dose_rate_sv_per_year": 0.48966196551874414,
+          "absorbed_dose_rate_gy_per_year": 0.2771277770467308,
+          "primary_dose_rate_sv_per_year": 0.22638134359959522,
+          "neutron_dose_rate_sv_per_year": 0.04112881343394837,
+          "fragment_dose_rate_sv_per_year": 0.2138964199701746,
+          "photon_dose_rate_sv_per_year": 0.00825538851502582,
+          "statistical_uncertainty_sv_per_year": 0.02238863347269882
+        },
+        {
+          "areal_density_g_per_cm2": 30.0,
+          "dose_rate_sv_per_year": 0.5045912484867838,
+          "absorbed_dose_rate_gy_per_year": 0.3527851330803501,
+          "primary_dose_rate_sv_per_year": 0.20275206390925363,
+          "neutron_dose_rate_sv_per_year": 0.08131045728391113,
+          "fragment_dose_rate_sv_per_year": 0.2023082346512815,
+          "photon_dose_rate_sv_per_year": 0.01822049264233734,
+          "statistical_uncertainty_sv_per_year": 0.02708741798885985
+        },
+        {
+          "areal_density_g_per_cm2": 100.0,
+          "dose_rate_sv_per_year": 0.2830938475822147,
+          "absorbed_dose_rate_gy_per_year": 0.1618631169225563,
+          "primary_dose_rate_sv_per_year": 0.014749268939564828,
+          "neutron_dose_rate_sv_per_year": 0.08954544929452368,
+          "fragment_dose_rate_sv_per_year": 0.1405744987112175,
+          "photon_dose_rate_sv_per_year": 0.03822463063691059,
+          "statistical_uncertainty_sv_per_year": 0.02352479377330614
+        },
+        {
+          "areal_density_g_per_cm2": 300.0,
+          "dose_rate_sv_per_year": 0.10698565982824072,
+          "absorbed_dose_rate_gy_per_year": 0.0705764337395082,
+          "primary_dose_rate_sv_per_year": 0.00021347311406460942,
+          "neutron_dose_rate_sv_per_year": 0.03933926067377864,
+          "fragment_dose_rate_sv_per_year": 0.03397565094381433,
+          "photon_dose_rate_sv_per_year": 0.03345727509658523,
+          "statistical_uncertainty_sv_per_year": 0.006547262953556627
+        },
+        {
+          "areal_density_g_per_cm2": 600.0,
+          "dose_rate_sv_per_year": 0.022858734419804794,
+          "absorbed_dose_rate_gy_per_year": 0.01266081106645235,
+          "primary_dose_rate_sv_per_year": 2.845323666822729e-06,
+          "neutron_dose_rate_sv_per_year": 0.01192976158518238,
+          "fragment_dose_rate_sv_per_year": 0.004840727884452367,
+          "photon_dose_rate_sv_per_year": 0.006085399626503179,
+          "statistical_uncertainty_sv_per_year": 0.0038628487599986524
+        }
+      ]
+    },
+    {
+      "name": "LUNAR_REGOLITH_PROXY (nominal)",
+      "added_material_density_kg_per_m3": 1800.0,
+      "interpolation": "log_linear",
+      "metadata": {
+        "source_tool": "Geant4 (geant4-pybind==0.1.4)",
+        "tool_version": "$Name: geant4-11-05 [MT]$",
+        "physics_list": "QGSP_BIC_HP",
+        "production_cuts": "2 mm default",
+        "geometry": "normal incidence slab + 2 cm G4_WATER phantom",
+        "random_seed": 42,
+        "species": [
+          "H",
+          "He",
+          "C",
+          "O",
+          "Fe"
+        ],
+        "spectrum_id": "crdb_spectra.json",
+        "spectrum_sha256": "83009c613031053abfcba3538ed43b4a40193acf497b45687996daca210f490e",
+        "material_stack": "LUNAR_REGOLITH_PROXY",
+        "scoring_quantity": "energy_deposition_with_ICRP60_Q_LET",
+        "dose_quantity_label": "dose equivalent (Sv, ICRP 60 Q(L) proxy)",
+        "is_proxy": true,
+        "conversion_reference": "Step-level ICRP 60 Q(L_inf) using G4EmCalculator electronic dE/dx in water (not organ-weighted ICRP 103 effective dose).",
+        "illustrative_only": false,
+        "spectrum_envelope": "nominal",
+        "scenario_label": "LUNAR_REGOLITH_PROXY",
+        "notes": "7 log-spaced bins in [0.05, 100] GeV/n; 300 primaries per (species, E, x). Log-log interpolation bridges Voyager 1 / AMS-02 gap."
+      },
+      "points": [
+        {
+          "areal_density_g_per_cm2": 0.0,
+          "dose_rate_sv_per_year": 1.2951683540916084,
+          "absorbed_dose_rate_gy_per_year": 0.4268360433320856,
+          "primary_dose_rate_sv_per_year": 1.159981311588449,
+          "neutron_dose_rate_sv_per_year": 0.007977611708619494,
+          "fragment_dose_rate_sv_per_year": 0.12274346817287461,
+          "photon_dose_rate_sv_per_year": 0.004465962621664911,
+          "statistical_uncertainty_sv_per_year": 0.0188040873103939
+        },
+        {
+          "areal_density_g_per_cm2": 1.0,
+          "dose_rate_sv_per_year": 1.2416016947334396,
+          "absorbed_dose_rate_gy_per_year": 0.45015356782616334,
+          "primary_dose_rate_sv_per_year": 1.0322128819769987,
+          "neutron_dose_rate_sv_per_year": 0.014523190746854675,
+          "fragment_dose_rate_sv_per_year": 0.18970547635158383,
+          "photon_dose_rate_sv_per_year": 0.005160145658002925,
+          "statistical_uncertainty_sv_per_year": 0.03601431278784805
+        },
+        {
+          "areal_density_g_per_cm2": 3.0,
+          "dose_rate_sv_per_year": 0.9282752422795874,
+          "absorbed_dose_rate_gy_per_year": 0.509769005198129,
+          "primary_dose_rate_sv_per_year": 0.6319703897400779,
+          "neutron_dose_rate_sv_per_year": 0.028045863288470422,
+          "fragment_dose_rate_sv_per_year": 0.2623032994799844,
+          "photon_dose_rate_sv_per_year": 0.005955689771054863,
+          "statistical_uncertainty_sv_per_year": 0.039702004698175516
+        },
+        {
+          "areal_density_g_per_cm2": 10.0,
+          "dose_rate_sv_per_year": 0.80297849733376,
+          "absorbed_dose_rate_gy_per_year": 0.28653150845619274,
+          "primary_dose_rate_sv_per_year": 0.5021503803062258,
+          "neutron_dose_rate_sv_per_year": 0.03380096259218916,
+          "fragment_dose_rate_sv_per_year": 0.2585396409587301,
+          "photon_dose_rate_sv_per_year": 0.008487513476614946,
+          "statistical_uncertainty_sv_per_year": 0.03673498110021227
+        },
+        {
+          "areal_density_g_per_cm2": 30.0,
+          "dose_rate_sv_per_year": 0.46677175832525836,
+          "absorbed_dose_rate_gy_per_year": 0.310636208511556,
+          "primary_dose_rate_sv_per_year": 0.17386824530307451,
+          "neutron_dose_rate_sv_per_year": 0.08338455273916238,
+          "fragment_dose_rate_sv_per_year": 0.1908011595588169,
+          "photon_dose_rate_sv_per_year": 0.018717800724204547,
+          "statistical_uncertainty_sv_per_year": 0.0221473311724647
+        },
+        {
+          "areal_density_g_per_cm2": 100.0,
+          "dose_rate_sv_per_year": 0.3073529687933057,
+          "absorbed_dose_rate_gy_per_year": 0.17130296461150285,
+          "primary_dose_rate_sv_per_year": 0.01768091202200337,
+          "neutron_dose_rate_sv_per_year": 0.1330166067918604,
+          "fragment_dose_rate_sv_per_year": 0.11237849201840554,
+          "photon_dose_rate_sv_per_year": 0.04427695796104004,
+          "statistical_uncertainty_sv_per_year": 0.01382152979534118
+        },
+        {
+          "areal_density_g_per_cm2": 300.0,
+          "dose_rate_sv_per_year": 0.1640920676652985,
+          "absorbed_dose_rate_gy_per_year": 0.08348277054744746,
+          "primary_dose_rate_sv_per_year": 0.0007940899509453626,
+          "neutron_dose_rate_sv_per_year": 0.08344415062790747,
+          "fragment_dose_rate_sv_per_year": 0.04902648286114279,
+          "photon_dose_rate_sv_per_year": 0.03082734422530489,
+          "statistical_uncertainty_sv_per_year": 0.008510000683803068
+        },
+        {
+          "areal_density_g_per_cm2": 600.0,
+          "dose_rate_sv_per_year": 0.0391527773900241,
+          "absorbed_dose_rate_gy_per_year": 0.01661729027644844,
+          "primary_dose_rate_sv_per_year": 5.769891188527296e-05,
+          "neutron_dose_rate_sv_per_year": 0.024676637870052087,
+          "fragment_dose_rate_sv_per_year": 0.00866140861412287,
+          "photon_dose_rate_sv_per_year": 0.0057570319939639954,
+          "statistical_uncertainty_sv_per_year": 0.0034032982094703507
+        }
+      ]
+    },
+    {
+      "name": "LUNAR_REGOLITH_PROXY (conservative)",
+      "added_material_density_kg_per_m3": 1800.0,
+      "interpolation": "log_linear",
+      "metadata": {
+        "source_tool": "Geant4 (geant4-pybind==0.1.4)",
+        "tool_version": "$Name: geant4-11-05 [MT]$",
+        "physics_list": "QGSP_BIC_HP",
+        "production_cuts": "2 mm default",
+        "geometry": "normal incidence slab + 2 cm G4_WATER phantom",
+        "random_seed": 42,
+        "species": [
+          "H",
+          "He",
+          "C",
+          "O",
+          "Fe"
+        ],
+        "spectrum_id": "crdb_spectra.json",
+        "spectrum_sha256": "83009c613031053abfcba3538ed43b4a40193acf497b45687996daca210f490e",
+        "material_stack": "LUNAR_REGOLITH_PROXY",
+        "scoring_quantity": "energy_deposition_with_ICRP60_Q_LET",
+        "dose_quantity_label": "dose equivalent (Sv, ICRP 60 Q(L) proxy)",
+        "is_proxy": true,
+        "conversion_reference": "Step-level ICRP 60 Q(L_inf) using G4EmCalculator electronic dE/dx in water (not organ-weighted ICRP 103 effective dose).",
+        "illustrative_only": false,
+        "spectrum_envelope": "conservative",
+        "scenario_label": "LUNAR_REGOLITH_PROXY",
+        "notes": "7 log-spaced bins in [0.05, 100] GeV/n; 300 primaries per (species, E, x). Log-log interpolation bridges Voyager 1 / AMS-02 gap."
+      },
+      "points": [
+        {
+          "areal_density_g_per_cm2": 0.0,
+          "dose_rate_sv_per_year": 1.4028757005235806,
+          "absorbed_dose_rate_gy_per_year": 0.4566669372407772,
+          "primary_dose_rate_sv_per_year": 1.2586519466571147,
+          "neutron_dose_rate_sv_per_year": 0.008457096218166585,
+          "fragment_dose_rate_sv_per_year": 0.13108132928018654,
+          "photon_dose_rate_sv_per_year": 0.004685328368112438,
+          "statistical_uncertainty_sv_per_year": 0.019985277556561366
+        },
+        {
+          "areal_density_g_per_cm2": 1.0,
+          "dose_rate_sv_per_year": 1.3434768236984183,
+          "absorbed_dose_rate_gy_per_year": 0.4813704452457275,
+          "primary_dose_rate_sv_per_year": 1.119852609697299,
+          "neutron_dose_rate_sv_per_year": 0.015430129908517987,
+          "fragment_dose_rate_sv_per_year": 0.20278399930293092,
+          "photon_dose_rate_sv_per_year": 0.005410084789670211,
+          "statistical_uncertainty_sv_per_year": 0.038412720584071004
+        },
+        {
+          "areal_density_g_per_cm2": 3.0,
+          "dose_rate_sv_per_year": 0.9990069310455939,
+          "absorbed_dose_rate_gy_per_year": 0.5445546801696098,
+          "primary_dose_rate_sv_per_year": 0.6839727211304604,
+          "neutron_dose_rate_sv_per_year": 0.029593722626133488,
+          "fragment_dose_rate_sv_per_year": 0.27920554775700057,
+          "photon_dose_rate_sv_per_year": 0.006234939531999738,
+          "statistical_uncertainty_sv_per_year": 0.04211498149630283
+        },
+        {
+          "areal_density_g_per_cm2": 10.0,
+          "dose_rate_sv_per_year": 0.857232018373967,
+          "absorbed_dose_rate_gy_per_year": 0.30409792764490534,
+          "primary_dose_rate_sv_per_year": 0.5388115045032195,
+          "neutron_dose_rate_sv_per_year": 0.03550313578266043,
+          "fragment_dose_rate_sv_per_year": 0.27409098968616896,
+          "photon_dose_rate_sv_per_year": 0.008826388401918265,
+          "statistical_uncertainty_sv_per_year": 0.039021391188048093
+        },
+        {
+          "areal_density_g_per_cm2": 30.0,
+          "dose_rate_sv_per_year": 0.49321680628810427,
+          "absorbed_dose_rate_gy_per_year": 0.3286813051286285,
+          "primary_dose_rate_sv_per_year": 0.1853729324776919,
+          "neutron_dose_rate_sv_per_year": 0.08759390913402199,
+          "fragment_dose_rate_sv_per_year": 0.20092018602418965,
+          "photon_dose_rate_sv_per_year": 0.019329778652200837,
+          "statistical_uncertainty_sv_per_year": 0.023395103645904927
+        },
+        {
+          "areal_density_g_per_cm2": 100.0,
+          "dose_rate_sv_per_year": 0.31853199730658843,
+          "absorbed_dose_rate_gy_per_year": 0.17726245082391343,
+          "primary_dose_rate_sv_per_year": 0.018562347484582936,
+          "neutron_dose_rate_sv_per_year": 0.13823778532663245,
+          "fragment_dose_rate_sv_per_year": 0.11643502664686511,
+          "photon_dose_rate_sv_per_year": 0.04529683784851178,
+          "statistical_uncertainty_sv_per_year": 0.014378981147070225
+        },
+        {
+          "areal_density_g_per_cm2": 300.0,
+          "dose_rate_sv_per_year": 0.16822844286113992,
+          "absorbed_dose_rate_gy_per_year": 0.08539681524093452,
+          "primary_dose_rate_sv_per_year": 0.0008194978027010884,
+          "neutron_dose_rate_sv_per_year": 0.08587822513951274,
+          "fragment_dose_rate_sv_per_year": 0.050156889492209394,
+          "photon_dose_rate_sv_per_year": 0.03137383042671873,
+          "statistical_uncertainty_sv_per_year": 0.008784241137706978
+        },
+        {
+          "areal_density_g_per_cm2": 600.0,
+          "dose_rate_sv_per_year": 0.03998771141157204,
+          "absorbed_dose_rate_gy_per_year": 0.016932982248451238,
+          "primary_dose_rate_sv_per_year": 5.9789074588732705e-05,
+          "neutron_dose_rate_sv_per_year": 0.02521162517301965,
+          "fragment_dose_rate_sv_per_year": 0.008868580972173568,
+          "photon_dose_rate_sv_per_year": 0.005847716191790206,
+          "statistical_uncertainty_sv_per_year": 0.0035006037672718885
+        }
+      ]
+    }
+  ]
+}

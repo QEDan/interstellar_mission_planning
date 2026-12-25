@@ -1,0 +1,124 @@
+{
+  "retrieval_date_utc": "2026-12-24T20:44:56Z",
+  "endpoint": "https://lpsc.in2p3.fr/crdb/rest.php",
+  "energy_type": "EKN",
+  "energy_unit": "GeV/n",
+  "flux_unit": "1/(m^2*s*sr*GeV/n)",
+  "crdb_citations": [
+    "- Maurin, Melot, Taillet, A&A 569, A32 (2014) [https://ui.adsabs.harvard.edu/abs/2014A%26A...569A..32M]",
+    "- Maurin, Dembinski, Gonzalez et al., Univ. 6, 102 (2020) [https://ui.adsabs.harvard.edu/abs/2020Univ....6..102M]",
+    "- Maurin, Ahlers, Dembinski et al., EPJC 83, 971 (2023) [https://ui.adsabs.harvard.edu/abs/2023EPJC...83..971M]"
+  ],
+  "queries": {
+    "H": {
+      "url": "https://lpsc.in2p3.fr/crdb/rest.php",
+      "params": {
+        "num": "H",
+        "energy_type": "EKN",
+        "energy_convert_level": "2",
+        "format": "csv"
+      }
+    },
+    "He": {
+      "url": "https://lpsc.in2p3.fr/crdb/rest.php",
+      "params": {
+        "num": "He",
+        "energy_type": "EKN",
+        "energy_convert_level": "2",
+        "format": "csv"
+      }
+    },
+    "C": {
+      "url": "https://lpsc.in2p3.fr/crdb/rest.php",
+      "params": {
+        "num": "C",
+        "energy_type": "EKN",
+        "energy_convert_level": "2",
+        "format": "csv"
+      }
+    },
+    "O": {
+      "url": "https://lpsc.in2p3.fr/crdb/rest.php",
+      "params": {
+        "num": "O",
+        "energy_type": "EKN",
+        "energy_convert_level": "2",
+        "format": "csv"
+      }
+    },
+    "Fe": {
+      "url": "https://lpsc.in2p3.fr/crdb/rest.php",
+      "params": {
+        "num": "Fe",
+        "energy_type": "EKN",
+        "energy_convert_level": "2",
+        "format": "csv"
+      }
+    }
+  },
+  "selected_sub_experiments": {
+    "H": {
+      "low_energy": [
+        "Voyager1-LET (2012/12-2015/06)",
+        "Voyager1-HET-Aend (2012/12-2015/06)",
+        "Voyager1-HET (2012/12-2015/06)"
+      ],
+      "high_energy": [
+        "AMS02 (2011/05-2018/05)"
+      ]
+    },
+    "He": {
+      "low_energy": [
+        "Voyager1-LET (2012/12-2015/06)",
+        "Voyager1-HET-Aend (2012/12-2015/06)",
+        "Voyager1-HET (2012/12-2015/06)"
+      ],
+      "high_energy": [
+        "AMS02 (2011/05-2018/05)"
+      ]
+    },
+    "C": {
+      "low_energy": [
+        "Voyager1-LET (2012/12-2015/06)",
+        "Voyager1-HET-Aend (2012/12-2015/06)",
+        "Voyager1-HET-Bend (2012/12-2014/12)"
+      ],
+      "high_energy": [
+        "AMS02 (2011/05-2018/05)"
+      ]
+    },
+    "O": {
+      "low_energy": [
+        "Voyager1-LET (2012/12-2015/06)",
+        "Voyager1-HET-Aend (2012/12-2015/06)",
+        "Voyager1-HET-Bend (2012/12-2014/12)"
+      ],
+      "high_energy": [
+        "AMS02 (2011/05-2018/05)"
+      ]
+    },
+    "Fe": {
+      "low_energy": [
+        "Voyager1-LET (2012/12-2015/06)",
+        "Voyager1-HET-Aend (2012/12-2015/06)",
+        "Voyager1-HET-Bend (2012/12-2014/12)"
+      ],
+      "high_energy": [
+        "AMS02 (2011/05-2019/10)"
+      ]
+    }
+  },
+  "limitations": [
+    "AMS-02 data were measured at 1 AU with residual solar modulation (phi ~590-640 MV).",
+    "Energy gap exists between Voyager 1 HET upper energies and high-energy AMS-02 bins.",
+    "CRDB provides flux measurements only, not dose conversion or particle transport."
+  ],
+  "checksums": {
+    "raw/H.csv": "b34319bcfeb2ec201abdf8545911eab839243f2c1262bc4ae67440bdaebf23f0",
+    "raw/He.csv": "189dc87bca52b9f5818b646f0787816244d118cba6987e9319577f5b882f8315",
+    "raw/C.csv": "443b29460abf376210c67c48910fd3e74a2e32568596c77546b3832c5a43052f",
+    "raw/O.csv": "d4bb6832b5e8d9cb002ecaeb22572d6c045bdb18445fb32432d5586f99dc6b19",
+    "raw/Fe.csv": "202e24e9cb8df89c68b73cd633086635979793922f2390fb1cddf111cdeb239e",
+    "crdb_spectra.json": "83009c613031053abfcba3538ed43b4a40193acf497b45687996daca210f490e"
+  }
+}

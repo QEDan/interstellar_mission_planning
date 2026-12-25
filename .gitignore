@@ -129,3 +129,7 @@ dmypy.json
 .pyre/
 
 .idea/
+
+# Downloaded/generated radiation transport artifacts (regenerable via scripts/)
+data/radiation/raw/
+radiation_transport/build/
