@@ -51,9 +51,20 @@ For engineering design, replace the screening response with validated
 species/energy-resolved particle transport and a selected radiation protection
 quantity/standard.
 
-The next-step plan for replacing illustrative dose responses with publicly
-sourced spectra and a bounded transport calculation is in
+The transport-backed workflow using public CRDB/Voyager 1 spectra and Geant4
+(`QGSP_BIC_HP` via `geant4-pybind` or native C++) follows
 [`docs/radiation_shielding_mass_estimation_plan.md`](docs/radiation_shielding_mass_estimation_plan.md).
+Raw downloaded CRDB CSVs (`data/radiation/raw/`) and CMake build artifacts
+(`radiation_transport/build/`) are gitignored and can be regenerated with:
+
+```bash
+uv run python scripts/fetch_cosmic_ray_spectra.py
+uv run python scripts/plot_radiation_shielding.py
+```
+
+See [`radiation_transport/README.md`](radiation_transport/README.md) for
+installing `geant4-pybind` (via `uv`), downloading Geant4 datasets, running the
+MSL RAD cross-check, and regenerating `data/radiation/geant4_response_table.json`.
 
 ## Development Setup
 

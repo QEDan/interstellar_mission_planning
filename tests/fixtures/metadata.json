@@ -1,0 +1,11 @@
+{
+  "retrieval_date_utc": "2026-12-24T20:44:56Z",
+  "source": "CRDB (https://lpsc.in2p3.fr/crdb/)",
+  "references": [
+    "2016ApJ...831...18C",
+    "2021PhR...894....1A"
+  ],
+  "checksums": {
+    "crdb_h_excerpt.json": "f1b3d8b7bef35979e16b7222fb0d81b90ebd48bd303215aa99f41a6c39630c3a"
+  }
+}

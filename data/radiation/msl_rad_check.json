@@ -1,0 +1,27 @@
+{
+  "geant4_version": "$Name: geant4-11-05 [MT]$",
+  "physics_list": "QGSP_BIC_HP",
+  "shield_al_g_per_cm2": 18.0,
+  "spectrum_source": "AMS-02 1 AU solar-modulated (CRDB, phi ~ 590-640 MV)",
+  "incidence": "normal",
+  "phantom": "1 cm G4_WATER",
+  "simulated_mgy_per_day": 0.24622048547730818,
+  "simulated_msv_per_day": 0.517296878100519,
+  "simulated_sv_per_year": 0.18894268472621456,
+  "simulated_q": 2.1009497934248587,
+  "breakdown_sv_per_year": {
+    "primary": 0.06471189603817676,
+    "neutron": 0.023074153744072724,
+    "fragment": 0.09106829296586358,
+    "photon": 0.010088341978101932
+  },
+  "measured_zeitlin_2013": {
+    "mgy_per_day": 0.48,
+    "msv_per_day": 1.84,
+    "msv_per_day_unc": 0.33,
+    "quality_factor": 3.82
+  },
+  "ratio_msv_sim_to_measured": 0.2811396076633256,
+  "ratio_mgy_sim_to_measured": 0.5129593447443921,
+  "elapsed_s": 270.8090307712555
+}

@@ -1,0 +1,100 @@
+{
+  "source": "CRDB (https://lpsc.in2p3.fr/crdb/)",
+  "retrieval_date": "2026-12-24T20:44:56Z",
+  "energy_type": "EKN",
+  "energy_unit": "GeV/n",
+  "flux_unit": "1/(m^2*s*sr*GeV/n)",
+  "notes": "Minimal public CRDB excerpt for offline unit tests (Voyager 1 Cummings et al. 2016 + AMS-02 Aguilar et al. 2021).",
+  "species": {
+    "H": {
+      "low_energy_sub_exps": [
+        "Voyager1-HET (2012/12-2015/06)"
+      ],
+      "high_energy_sub_exps": [
+        "AMS02 (2011/05-2018/05)"
+      ],
+      "references": [
+        "2016ApJ...831...18C",
+        "2021PhR...894....1A"
+      ],
+      "bin_count": 5,
+      "bins": [
+        {
+          "e_mean": 0.07909999787807465,
+          "e_low": 0.07450000196695328,
+          "e_high": 0.08370000123977661,
+          "flux": 24430.0,
+          "err_stat_minus": 1263.0,
+          "err_stat_plus": 1263.0,
+          "err_syst_minus": 1221.0,
+          "err_syst_plus": 1221.0,
+          "sub_exp": "Voyager1-HET (2012/12-2015/06)",
+          "reference": "2016ApJ...831...18C",
+          "phi_mv": 710.1,
+          "distance_au": 127.25,
+          "is_upper_limit": false
+        },
+        {
+          "e_mean": 0.14390000700950623,
+          "e_low": 0.13279999792575836,
+          "e_high": 0.15489999949932098,
+          "flux": 19270.0,
+          "err_stat_minus": 972.29998779297,
+          "err_stat_plus": 972.29998779297,
+          "err_syst_minus": 963.5,
+          "err_syst_plus": 963.5,
+          "sub_exp": "Voyager1-HET (2012/12-2015/06)",
+          "reference": "2016ApJ...831...18C",
+          "phi_mv": 710.1,
+          "distance_au": 127.25,
+          "is_upper_limit": false
+        },
+        {
+          "e_mean": 0.164900004863739,
+          "e_low": 0.15489999949932098,
+          "e_high": 0.17489999532699585,
+          "flux": 18200.0,
+          "err_stat_minus": 919.70001220703,
+          "err_stat_plus": 919.70001220703,
+          "err_syst_minus": 910.0,
+          "err_syst_plus": 910.0,
+          "sub_exp": "Voyager1-HET (2012/12-2015/06)",
+          "reference": "2016ApJ...831...18C",
+          "phi_mv": 710.1,
+          "distance_au": 127.25,
+          "is_upper_limit": false
+        },
+        {
+          "e_mean": 10.589330983962,
+          "e_low": 10.101924200244,
+          "e_high": 11.098608096625,
+          "flux": 17.367593170921,
+          "err_stat_minus": 0.0,
+          "err_stat_plus": 0.0,
+          "err_syst_minus": 0.17056562456408,
+          "err_syst_plus": 0.17056562456408,
+          "sub_exp": "AMS02 (2011/05-2018/05)",
+          "reference": "2021PhR...894....1A",
+          "phi_mv": 636.6,
+          "distance_au": 1.0,
+          "is_upper_limit": false
+        },
+        {
+          "e_mean": 11.587175956324,
+          "e_low": 11.098608096625,
+          "e_high": 12.095800006156,
+          "flux": 13.98928331033,
+          "err_stat_minus": 0.0,
+          "err_stat_plus": 0.0,
+          "err_syst_minus": 0.14039424362455,
+          "err_syst_plus": 0.14039424362455,
+          "sub_exp": "AMS02 (2011/05-2018/05)",
+          "reference": "2021PhR...894....1A",
+          "phi_mv": 636.6,
+          "distance_au": 1.0,
+          "is_upper_limit": false
+        }
+      ]
+    }
+  }
+}
