@@ -704,7 +704,7 @@ class Starship:
         plt.xlabel('Time (years)')
         plt.ylabel('Fuel Mass (kg)')
         plt.subplot(313)
-        plt.plot(times, positions)
+        plt.plot(times, positions, label='Mission trajectory')
         plt.xlabel('Time (years)')
         plt.ylabel('Position (light years)')
         if show_destination:

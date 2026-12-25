@@ -255,8 +255,11 @@ class TestStarship:
 
     def test_plot_history(self):
         """Test that plot_history returns a figure"""
-        fig = self.starship.plot_history()
+        fig = self.starship.plot_history(show_destination=False)
         assert isinstance(fig, plt.Figure)
+        legend = fig.axes[2].get_legend()
+        assert legend is not None
+        assert [text.get_text() for text in legend.get_texts()] == ['Mission trajectory']
         plt.close()
 
     @pytest.mark.parametrize('direction', [1, -1])
